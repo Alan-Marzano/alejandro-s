@@ -1,0 +1,303 @@
+@media screen and (min-width: 1200px) {
+
+  .carousel-image {
+    height: 35rem;
+    width: 100%;
+  }
+
+  .nosotros-imagen {
+    width: 60%;
+    max-width: 50%;
+    height: 32rem;
+
+  }
+
+  .sucursales-imagen {
+    width: 60%;
+    height: 22rem;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .NavbarItems {
+    position: relative;
+  }
+
+  .nav-menu {
+    height: 20rem;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 50px;
+    left: -100%;
+    opacity: 1;
+    transition: all 0.5s ease;
+    text-align: center;
+    justify-content: center;
+    line-height: 2rem;
+  }
+
+  .nav-menu.active {
+    background-color: #212529;
+    height: 20rem;
+    left: 0;
+    opacity: 1;
+    transition: all 0.6s ease;
+    z-index: 1;
+  }
+
+  .nav-links {
+    text-align: center;
+    padding: 0;
+    width: 100%;
+    display: table;
+  }
+
+  .nav-links:hover {
+    color: #fff;
+    transform: scale(1.2);
+    transition: all 0.3s ease;
+  }
+
+  .nav-item:hover {
+    border: none;
+  }
+
+  .nav-item {
+    width: 100%;
+  }
+
+  .navbar-logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(25%, 20%);
+  }
+
+  .menu-icon {
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translate(-100%, 0%);
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: #fff;
+  }
+
+  .container-fluid-2 {
+    height: 36rem;
+  }
+
+  .container-fluid-3 {
+    height: 36rem;
+  }
+
+ .pedido-aquí {
+   
+    margin-left: 5rem;
+  }
+
+  .nosotros-imagen {
+    width: 70%;
+  }
+
+  .sucursales-imagen {
+    width: 70%;
+
+  }
+
+}
+
+@media screen and (max-width: 700px) {
+
+  .container-fluid-2 {
+    height: 40rem;
+  }
+
+  .container-fluid-3 {
+    height: 40rem;
+  }
+
+  .nosotros-imagen {
+    width: 70%;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .portada-h4 {
+    font-size: 4rem;
+    margin-top: 2rem;
+  }
+
+  .portada-p {
+    font-size: 2rem;
+    margin-top: 7rem;
+  }
+
+  .container-fluid-2 {
+    height: 50rem;
+  }
+
+  .row-p {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .h1-p {
+    font-family: "Montserrat-bold";
+    font-weight: 600;
+  }
+
+  .container-fluid-3 {
+    height: 53rem;
+    padding-bottom: 1rem;
+  }
+
+  .row-e {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+
+  .left:nth-child(1) {
+    order: 2;
+  }
+
+  .right:nth-child(2) {
+    order: 1;
+  }
+
+  .h2-titulo {
+    font-family: "Montserrat-bold";
+    font-weight: 600;
+    margin-bottom: 2px;
+    font-size: 1.7rem;
+  }
+
+  .nosotros {
+    padding: 4rem 0 0;
+  }
+
+  .nosotros-imagen {
+    width: 90%;
+  }
+
+  .nosotros-p {
+    padding: 0 5% 4rem;
+  }
+
+  .titulos {
+    font-size: 3rem;
+  }
+
+  .titulos-2 {
+    font-size: 2rem;
+  }
+
+  .sucursales {
+    padding: 4rem 0;
+  }
+
+  .y {
+    width: 90%;
+  }
+
+  .y-2 {
+    width: 90%;
+  }
+
+  .container-fluid-5 {
+    margin: 0%;
+    padding: 0.8rem 2.5rem;
+    height: 30rem;
+  }
+
+  
+
+ 
+
+  .footer-link {
+    padding: 0 2.8rem 1.1rem 0;
+  }
+
+  .f-link {
+    margin-left: 0.5rem;
+  }
+
+  .foo {
+    font-size: 1rem;
+  }
+
+  .reservas-t {
+    margin: 2rem 0 3rem;
+  }
+
+  .container-fluid-6 {
+    padding: 4rem 2rem;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .portada-h4 {
+    font-size: 3rem;
+    margin-top: 7rem;
+    font-family: Cambria, "Cochin", Georgia, Times, Times New Roman, serif;
+    font-style: italic;
+  }
+
+  .portada-p {
+    font-size: 2rem;
+    margin-top: 7rem;
+    font-family: Cambria, "Cochin", Georgia, Times, Times New Roman, serif;
+    font-style: italic;
+  }
+
+  .h1-p {
+    font-style: italic;
+    font-family: Cambria, "Cochin", Georgia, Times, Times New Roman, serif;
+  }
+
+  .h2-titulo {
+    font-style: italic;
+    font-family: Cambria, "Cochin", Georgia, Times, Times New Roman, serif;
+  }
+
+  .pedidos {
+    height: 35rem;
+  }
+
+  .pedido-p {
+    font-size: 1.5rem;
+  }
+
+  .pedido-aquí {
+    font-size: 1rem;
+  }
+
+  .titulos {
+    font-size: 2.5rem;
+    font-weight: 600;
+  }
+
+  .titulos-2 {
+    font-size: 2rem;
+    font-weight: 600;
+  }
+
+  .foo {
+    font-size: 1rem;
+  }
+
+  .nosotros-imagen {
+    width: 90%;
+  }
+
+  .nosotros-imagen {
+    width: 90%;
+  }
+
+}

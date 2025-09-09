@@ -1,0 +1,67 @@
+.carousel-item {
+    padding: 7% 15%;
+}
+
+.carousel-image {
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-img-1 {
+    background-image: url("/carrusel1.jpg");
+    background-color: rgb(90, 90, 90);
+    background-blend-mode: soft-light;
+
+}
+
+.bg-img-2 {
+    background-image: url("/carrusel2.jpg");
+    background-color: rgb(90, 90, 90);
+    background-blend-mode: soft-light;
+}
+
+.bg-img-3 {
+    background-image: url("/carrusel3.jpg");
+    background-color: rgb(90, 90, 90);
+    background-blend-mode: soft-light;
+}
+
+.bg-img-4 {
+    background-image: url("/carrusel4.jpg");
+    background-color: rgb(90, 90, 90);
+    background-blend-mode: soft-light;
+}
+
+.bg-img-5 {
+    background-image: url("/carrusel5.jpg");
+    background-color: rgb(90, 90, 90);
+    background-blend-mode: soft-light;
+}
+
+.portada {
+    position: relative;
+}
+
+.portada-h4 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 5rem;
+    font-weight: 100;
+    color: #fff;
+    font-style: italic;
+}
+
+.portada-p {
+    font-size: 2.5rem;
+    color: rgb(221, 206, 206);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 7rem;
+    font-family: Cambria, "Cochin", Georgia, Times, Times New Roman, serif;
+    font-style: italic;
+}

@@ -1,0 +1,43 @@
+.container-fluid-4 {
+  width: 100%;
+  background-image: url("/menu.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.menú-card {
+  padding: 0 0 5rem;
+  width: 90%;
+  margin: auto;
+  padding: 4rem 0;
+  font-family: Cambria, "Cochin", Georgia, Times, Times New Roman, serif;
+  color: #b84a4a;
+  text-align: center;
+}
+
+.Menú-titulo {
+  font-family: "Montserrat-bold";
+  font-size: 7rem;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 4rem;
+  color: #b84a4a;
+}
+
+.menú-col {
+  background-color: #fffde8;
+  margin: auto;
+  font-weight: 600;
+}
+
+.menú-lista {
+  list-style: none;
+  text-align: center;
+  padding-right: 2rem;
+}
+
+.menú-titulo {
+  margin: auto;
+  color: #b84a4a;
+  font-weight: 700;
+}

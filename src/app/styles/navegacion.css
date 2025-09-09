@@ -1,0 +1,241 @@
+.nav {
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    width: 100%;
+    height: 4.5rem !important;
+    align-items: center;
+    justify-content: space-between;
+    background: rgb(184, 74, 74);
+    background: linear-gradient(90deg, rgba(184, 74, 74, 1) 0%, rgba(240, 147, 120, 1) 24%, rgba(184, 74, 74, 1) 100%);
+
+    text-decoration: none;
+    
+    font-family: "Montserrat-black";
+
+}
+
+.nav .navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.c {
+    display: flex;
+    color: #fff;  
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-family: "Montserrat-black";
+    align-items: center;
+    font-weight: 500;
+}
+
+.logg {
+    height: 3rem;
+    width: 3rem;
+    margin-right: 1rem;
+}
+
+.nav__menu-bar {
+    display: flex;
+    flex-direction: column;
+    row-gap: 6px;
+    cursor: pointer;
+}
+
+.nav__menu-bar div {
+    width: 40px;
+    height: 4px;
+    background-color: #fffde8;
+    border-radius: 2px;
+    margin-right: 0.5rem;
+    margin: auto;
+    padding: auto;
+}
+
+.nav__menu-list {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 72px;
+    width: 288px;
+    row-gap: 2rem;
+    right: -530px;
+    transition: all 0.2s;
+    min-height: calc(100vh - 60px);
+}
+
+.nav__menu-list a {
+    font-size: 1.2rem;
+    color: #fffde8;
+    font-weight: 500;
+    text-decoration: none;
+    gap: 5rem;
+    padding: 0 1rem;
+}
+
+.nav__menu-list.active {
+    right: 0;
+    background-color: rgb(33, 32, 32);
+    padding-top: 2rem;
+}
+
+.nav__link {
+    font-size: 18px;
+    position: relative;
+    transition: all 0.2s;
+}
+
+.nav__menu-list a:hover {
+    font-weight: bold;
+    color: #b84a4a;
+}
+
+.center {
+    min-height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+/*------media query------*/
+@media screen and (min-width: 279px) {
+
+    .nav {
+        height: 8rem;
+    }
+
+    .nav .navbar-brand {
+        font-size: medium;
+        margin-left: 0;
+        margin: auto;
+    }
+
+    .navbar-brand span {
+        font-size: medium;
+        z-index: 100;
+    }
+
+    .nav__menu-bar {
+        margin: auto;
+        padding: 50px auto;
+        height: 2rem;
+    }
+
+   
+
+}
+
+@media screen and (min-width: 360px) {
+
+    .nav {
+        height: 6rem;
+    }
+
+    .nav .navbar-brand {
+        margin-left: 2%;
+    }
+
+    .nav__menu-bar {
+        margin-right: 10%;
+    }
+
+    .nav__menu-list {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+
+        width: 288px;
+        row-gap: 2rem;
+        right: -530px;
+        transition: all 0.8s;
+        min-height: calc(100vh - 60px);
+    }
+
+    .nav__menu-list.active {
+        margin-top: 0rem;
+    }
+
+}
+
+
+@media screen and (min-width: 500px) {
+
+    .nav .navbar-brand {
+        font-size: larger;
+        margin-left: 5%;
+    }
+
+    .nav__menu-bar {
+        margin-right: 10%;
+    }
+}
+
+@media screen and (min-width: 980px) {
+
+    .nav .navbar-brand {
+        font-size: small;
+        text-align: center;
+        margin: auto;
+    }
+
+    .nav__menu-bar {
+        display: none;
+    }
+
+    .nav__menu-list {
+        position: unset;
+        flex-direction: row;
+        min-height: fit-content;
+        width: fit-content;
+        column-gap: 0;
+        align-items: center;
+        text-align: center;
+        margin: auto;
+        justify-content: center;
+    }
+
+    .nav__link::before {
+        content: '';
+        position: absolute;
+        width: 0%;
+        height: 6px;
+        bottom: -16px;
+        left: 0;
+        background-color: black;
+        transition: all 0.2s;
+    }
+
+    .nav__link:hover:before {
+        width: 100%;
+    }
+
+}
+
+@media screen and (min-width: 1112px) {
+
+    .nav .navbar-brand {
+        margin-left: 5.5%;
+    }
+
+    .nav__menu-list {
+        margin-right: 5.5%;
+    }
+
+}
+
+@media screen and (min-width: 1250px) {
+
+    .nav .navbar-brand {
+        margin-left: 8%;
+    }
+
+    .nav__menu-list {
+        margin-right: 10%;
+    }
+
+}

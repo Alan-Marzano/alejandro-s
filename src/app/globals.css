@@ -1,0 +1,48 @@
+@import 'modern-normalize/modern-normalize.css';
+
+@import '../app/styles/navegacion.css';
+@import '../app/styles/Footer.css';
+
+@import '../app/styles/Carrusel.css';
+@import '../app/styles/Presentación.css';
+@import '../app/styles/Espacios.css';
+@import '../app/styles/Pedido.css';
+
+@import '../app/styles/Nosotros.css';
+@import '../app/styles/Menu.css';
+@import '../app/styles/Sucursales.css';
+@import '../app/styles/Reservas.css';
+@import '../app/styles/Galeria.css';
+
+@import '../app/styles/Breakpoints.css';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 4.5rem 0 0;
+}
+
+h1 {
+  font-family: "Montserrat-bold";
+}
+
+.h2-titulo {
+  font-family: "Montserrat-bolder";
+  font-weight: 500;
+  margin-bottom: 2px;
+  font-size: 2.1rem;
+}
+
+h3 {
+  font-family: "Montserrat-bold";
+  font-size: 5rem;
+}
+
+h4 {
+  font-family: "Montserrat-black";
+  font-size: 3rem;
+}

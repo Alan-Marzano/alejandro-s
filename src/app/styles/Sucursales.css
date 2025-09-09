@@ -1,0 +1,89 @@
+.sucursales {
+  position: relative;
+  width: 100%;
+  height: 55rem;
+  background-color: #fffde8;
+  padding-top: 2rem;
+}
+
+.y {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  grid-gap: 1rem;
+  margin: 0 auto 1rem;
+  width: 70%;
+}
+
+.sucursales-img {
+  width: 100%;
+  height: 20rem;
+  display: grid;
+}
+
+.left-s {
+  overflow: hidden;
+}
+
+.left-s img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.right-s {
+  display: flex;
+  align-items: center;
+  object-fit: cover;
+  grid-column: 2;
+  grid-row: 1;
+  background-color: #fffde8;
+}
+
+.right-s p {
+  font-size: 1.2rem;
+  font-family: "Montserrat-bold";
+  margin: auto;
+}
+
+.y-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  grid-gap: 1rem;
+  margin: 0 auto;
+  width: 70%;
+}
+
+.sucursales-img-2 {
+  width: 100%;
+  height: 20rem;
+  display: grid;
+}
+
+.left-s {
+  overflow: hidden;
+}
+
+.left-s-2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.right-s-2 {
+  display: flex;
+  align-items: center;
+  object-fit: cover;
+  grid-column: 2;
+  grid-row: 1;
+  background-color: #fffde8;
+
+}
+
+.right-s-2 p {
+  font-size: 1.2rem;
+  font-family: "Montserrat-bold";
+  margin: auto;
+
+}

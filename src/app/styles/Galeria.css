@@ -1,0 +1,104 @@
+.container-fluid-6 {
+  padding: 3rem 2rem;
+  background-color: bisque;
+}
+
+.galleryWrap {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15.6rem, 1fr));
+  grid-template-rows: 12rem;
+  grid-gap: 1rem;
+  overflow: hidden;
+  background-color: bisque;
+}
+
+.galleryWrap .single {
+  cursor: pointer;
+}
+
+.galleryWrap .single img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+  border-radius: 10%;
+}
+
+.galleryWrap .single img:hover {
+  transform: scale(1.02);
+}
+
+.sliderWrap {
+  position: fixed;
+  top: 35px;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-size: 2rem;
+}
+
+.sliderWrap .btnClose,
+.sliderWrap .btnPrev,
+.sliderWrap .btnNext {
+  position: fixed;
+  cursor: pointer;
+  opacity: 0.6;
+  color: #fff;
+  z-index: 9999;
+}
+
+.btnNext:hover,
+.btnPrev:hover,
+.btnClose:hover {
+  opacity: 1;
+}
+
+.sliderWrap .btnClose {
+  top: 4rem;
+  right: 3rem;
+  color: #a13f3f;
+  background-color: #fff;
+  border-radius: 1.3rem;
+}
+
+.sliderWrap .btnPrev {
+  top: 50%;
+  left: 3rem;
+  color: #a13f3f;
+  background-color: #fff;
+  border-radius: 1.3rem;
+}
+
+.sliderWrap .btnNext {
+  top: 50%;
+  right: 3rem;
+  color: #a13f3f;
+  background-color: #fff;
+  border-radius: 1.3rem;
+}
+
+.fullScreenImage {
+  width: calc(100% - 40px);
+  height: calc(100% - 40px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fullScreenImage img {
+  max-width: 100%;
+  max-height: 100%;
+  pointer-events: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
